@@ -1,0 +1,17 @@
+product_id,product_name,category,cost_price
+P101,Dell Inspiron 15 Laptop,Laptops,45092.0
+P102,HP Pavilion 14 Laptop,Laptops,52912.0
+P103,Lenovo IdeaPad Slim 3 Laptop,Laptops,33592.0
+P201,Samsung Galaxy M35 5G,Smartphones,16149.0
+P202,Redmi Note 13 5G,Smartphones,14189.0
+P203,OnePlus Nord CE4,Smartphones,20999.0
+P204,Apple iPhone 15,Smartphones,62910.0
+P301,boAt Airdopes 141 Earbuds,Audio,714.0
+P302,Sony WH-CH520 Headphones,Audio,3143.0
+P303,JBL Flip 6 Speaker,Audio,7199.0
+P401,Noise ColorFit Pulse Smartwatch,Wearables,1739.0
+P402,Fire-Boltt Ninja Call Pro,Wearables,1099.0
+P501,Logitech M331 Silent Mouse,Accessories,539.0
+P502,Anker 20W Fast Charger,Accessories,714.0
+P503,SanDisk 128GB Pen Drive,Accessories,479.0
+P504,Mi Power Bank 20000mAh,Accessories,1363.0
